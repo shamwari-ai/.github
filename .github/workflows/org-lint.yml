@@ -37,7 +37,7 @@ permissions:
 
 jobs:
   lint:
-    uses: nyuchi/.github/.github/workflows/reusable-lint.yml@64f0ef5c2d63afe948c426c805a9c373fee41db1  # v0.56.0
+    uses: nyuchi/.github/.github/workflows/reusable-lint.yml@3e95273a2739b94aa9809f4405ea4636233e066c  # v0.59.0
     with:
       prettier: false
       json-validity: false
