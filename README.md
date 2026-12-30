@@ -64,11 +64,8 @@ Two things the snippet above does not show:
   requires — `lint / actionlint`, `lint / JSON validity`, `lint / prettier`,
   `lint / markdownlint`, `lint / yamllint` — and those strings depend on the
   calling job being named `lint`. Do not convert it to a matrix.
-- **`branches: [main]` is not right everywhere.** `shamwari-core`,
-  `shamwari-gateway` and `shamwari-web` default to `scaffold` while they wait
-  for their `git subtree split` imports, so a `push` filter of `[main]` gives
-  them no runs on their own default branch. Match the repo's actual default
-  branch, or the badge reads "no status" and nobody notices.
+- **Match the actual default branch.** Inspect each repository's current
+  default branch and CI configuration before changing workflow filters.
 
 ## Read this first
 
@@ -80,16 +77,10 @@ it says so.
 
 ## Ecosystem
 
-| Repo                                                                    |                                                                    |
-| ----------------------------------------------------------------------- | ------------------------------------------------------------------ |
-| [`shamwari`](https://github.com/shamwari-ai/shamwari)                   | the product monorepo — gateway, core, site, docs-site, db          |
-| [`shamwari-web`](https://github.com/shamwari-ai/shamwari-web)           | [shamwari.ai](https://shamwari.ai) — scaffold, awaiting extraction |
-| [`shamwari-gateway`](https://github.com/shamwari-ai/shamwari-gateway)   | the edge Worker — scaffold, awaiting extraction                    |
-| [`shamwari-core`](https://github.com/shamwari-ai/shamwari-core)         | the FastAPI service — scaffold, awaiting extraction                |
-| [`shamwari-platform`](https://github.com/shamwari-ai/shamwari-platform) | the customer console — not started                                 |
-| [`shamwari-sandbox`](https://github.com/shamwari-ai/shamwari-sandbox)   | the Rust execution host — not started                              |
-| [`shamwari-mind`](https://github.com/shamwari-ai/shamwari-mind)         | training pipeline and eval harness — not started                   |
-| [`docs`](https://github.com/shamwari-ai/docs)                           | [docs.shamwari.ai](https://docs.shamwari.ai) — live                |
+See the [organisation profile](profile/README.md) for the repository map and
+[the product repository](https://github.com/shamwari-ai/shamwari) for the
+current direction, implementation and release evidence. Keep both updated
+when changes land; do not treat scaffold-era descriptions as current status.
 
 ## Licence
 
