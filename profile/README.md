@@ -1,6 +1,6 @@
 # Shamwari AI
 
-**An African AI companion built in Zimbabwe.**
+**An AI companion for Africa and emerging markets, built in Zimbabwe.**
 
 _Shamwari_ means _friend_ in Shona. A friend serves; a friend does not
 control.
@@ -12,45 +12,41 @@ control.
 
 ## What Shamwari is
 
-Shamwari answers by citing the source rather than guessing it:
-Zimbabwean law, tax and policy, retrieved with the provision and its
-effective date. It is designed in three layers:
+Shamwari supports everyday questions, agriculture, weather intelligence,
+research, informal trade and building with AI. Zimbabwe is the first country,
+not the limit; law and policy are early proof of grounded retrieval, not the
+product's scope. The knowledge and evaluation direction centres on African
+languages, communities and contexts that frontier models often underserve.
 
-- **Mind**: an on-device, open-weight model. Personal data never leaves
-  the device.
-- **Ground**: Zimbabwean law, tax and policy, retrieved with citations.
-- **Cloud**: routed inference for community and platform questions,
-  never for personal data.
+- **Mind**: the intended on-device, open-weight model for personal scope.
+- **Ground**: permissioned, attributable knowledge and live first-party data.
+- **Cloud**: routed inference for community and platform questions, never
+  for personal data.
 
 Two rules are enforced in code: personal-scope content is never sent to
 a third-party model, and only open-weight output trains Shamwari Mind.
 
 ## Where it is today
 
-Shamwari is being built in public and is **not a product yet**.
-[shamwari.ai](https://shamwari.ai) and
-[docs.shamwari.ai](https://docs.shamwari.ai) are live; the core service
-and the gateway are written and tested but not deployed, and the Ground
-corpus is still empty. The
-[`shamwari` README](https://github.com/shamwari-ai/shamwari#where-this-actually-is-right-now)
-keeps the current status.
-
-Inside Mukoko, Shamwari features already run on Anthropic Claude through
-Cloudflare AI Gateway. The localised Shamwari model is **designed**, per
-the Nyuchi Architecture.
+The [product repository](https://github.com/shamwari-ai/shamwari) is the
+canonical home for application, site, documentation and engineering status.
+Read its [product direction](https://github.com/shamwari-ai/shamwari/blob/main/docs/product-positioning.md)
+and release evidence rather than treating historical plans as live status.
+Weather, news, places and other first-party services are part of the
+platform; each integration has its own test and deployment gates.
 
 ## Repositories
 
-| Repository                                                              | What it is                                                                     |
-| ----------------------------------------------------------------------- | ------------------------------------------------------------------------------ |
-| [`shamwari`](https://github.com/shamwari-ai/shamwari)                   | The main repository: architecture, scope rules and the core build. Apache 2.0. |
-| [`shamwari-core`](https://github.com/shamwari-ai/shamwari-core)         | The core service and its authoritative scope gate (Python, FastAPI).           |
-| [`shamwari-gateway`](https://github.com/shamwari-ai/shamwari-gateway)   | The edge API gateway on Cloudflare Workers.                                    |
-| [`shamwari-mind`](https://github.com/shamwari-ai/shamwari-mind)         | The Mind training pipeline, QLoRA configuration and evaluation harness.        |
-| [`shamwari-sandbox`](https://github.com/shamwari-ai/shamwari-sandbox)   | `code.shamwari.ai`, the sandbox host for personal-scope artefact execution.    |
-| [`shamwari-web`](https://github.com/shamwari-ai/shamwari-web)           | [shamwari.ai](https://shamwari.ai), the public site.                           |
-| [`shamwari-platform`](https://github.com/shamwari-ai/shamwari-platform) | `platform.shamwari.ai`, the API key and usage console.                         |
-| [`docs`](https://github.com/shamwari-ai/docs)                           | [docs.shamwari.ai](https://docs.shamwari.ai).                                  |
+| Repository                                                              | What it is                                                              |
+| ----------------------------------------------------------------------- | ----------------------------------------------------------------------- |
+| [`shamwari`](https://github.com/shamwari-ai/shamwari)                   | Product, app, site, docs and compatibility service code. Apache 2.0.    |
+| [`shamwari-core`](https://github.com/shamwari-ai/shamwari-core)         | Core scope, provenance and data-service contract; Rust migration.       |
+| [`shamwari-gateway`](https://github.com/shamwari-ai/shamwari-gateway)   | The edge API gateway on Cloudflare Workers.                             |
+| [`shamwari-mind`](https://github.com/shamwari-ai/shamwari-mind)         | The Mind training pipeline, QLoRA configuration and evaluation harness. |
+| [`shamwari-sandbox`](https://github.com/shamwari-ai/shamwari-sandbox)   | Sandbox execution and project environment work.                         |
+| [`shamwari-web`](https://github.com/shamwari-ai/shamwari-web)           | Historical public-site repository; canonical site is in the main repo.  |
+| [`shamwari-platform`](https://github.com/shamwari-ai/shamwari-platform) | `platform.shamwari.ai`, the API key and usage console.                  |
+| [`docs`](https://github.com/shamwari-ai/docs)                           | Legacy public documentation source; consolidation tracked in docs#40.   |
 
 ## The canonical documents
 
